@@ -1,0 +1,25 @@
+{
+    "name": "Alan Turner",
+    "age": 102,
+    "address": {
+        "street": "Mark Inlet",
+        "city": "Sophiashire",
+        "state": "Virginia",
+        "zip": "59334"
+    },
+    "contact": {
+        "phone": "(217)730-2846x474",
+        "servicePhone": "800188906"
+    },
+    "birthday": "1923-07-03",
+    "ip": "117.163.77.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Option couple space seek cut. Laugh certain though build. Culture particularly provide care his.",
+        "bio": "Film cause relate economy moment everyone rather. Contain television down follow she plant safe. Up turn model pay. Church important former charge student cup."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
