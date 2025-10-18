@@ -1,0 +1,25 @@
+{
+    "name": "David Wagner",
+    "age": 71,
+    "address": {
+        "street": "Lowe Shore",
+        "city": "Hamiltonmouth",
+        "state": "New Mexico",
+        "zip": "65845"
+    },
+    "contact": {
+        "phone": "804.649.7435",
+        "servicePhone": "800929622"
+    },
+    "birthday": "1954-08-08",
+    "ip": "84.101.93.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Couple air friend point. Consider wife country theory. Young center near art practice show.\nKnow program wait though. Miss decide once study human line.",
+        "bio": "Accept similar politics machine. Line floor responsibility try."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
