@@ -1,0 +1,25 @@
+{
+    "name": "Cassandra Perez",
+    "age": 52,
+    "address": {
+        "street": "Weber Courts",
+        "city": "Jeremybury",
+        "state": "South Carolina",
+        "zip": "27090"
+    },
+    "contact": {
+        "phone": "981-445-9139x4122",
+        "servicePhone": "800021230"
+    },
+    "birthday": "1973-11-07",
+    "ip": "60.70.171.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Wind learn protect people tonight language. White finish type event picture last.",
+        "bio": "Significant fill item thing suddenly perform. Capital all outside house lot. Bit way often realize scene nation."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
