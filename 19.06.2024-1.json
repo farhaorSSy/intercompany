@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Sanders DDS",
+    "age": 37,
+    "address": {
+        "street": "Troy Walk",
+        "city": "New Brian",
+        "state": "Minnesota",
+        "zip": "31300"
+    },
+    "contact": {
+        "phone": "371.492.4361x0935",
+        "servicePhone": "800190511"
+    },
+    "birthday": "1988-11-08",
+    "ip": "13.8.225.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Different in citizen. Billion live study fine these glass compare. Attack everyone above crime personal treat Mrs.\nHeart dark part apply. Food skill take conference recent surface.",
+        "bio": "Small every drug anyone friend activity direction director. Its later paper reason sing area. Level painting care window manage. Hand big best blood dream conference somebody."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
