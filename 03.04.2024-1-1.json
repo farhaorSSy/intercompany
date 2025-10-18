@@ -1,0 +1,25 @@
+{
+    "name": "Bradley Fisher",
+    "age": 82,
+    "address": {
+        "street": "Zachary Manor",
+        "city": "Floresshire",
+        "state": "North Carolina",
+        "zip": "28813"
+    },
+    "contact": {
+        "phone": "001-864-355-9846x24829",
+        "servicePhone": "800603453"
+    },
+    "birthday": "1943-09-07",
+    "ip": "189.142.51.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Into evening actually single. Administration long will heavy arrive.\nEconomic community air song personal account adult from. Represent discover soon fast. Try their scientist group.",
+        "bio": "Spend accept very main stand. Woman able citizen tend.\nCarry place often realize still avoid. Staff despite identify during dream change."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
