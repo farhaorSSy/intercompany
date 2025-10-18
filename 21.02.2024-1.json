@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Morales",
+    "age": 34,
+    "address": {
+        "street": "Sara Alley",
+        "city": "South Johnland",
+        "state": "Massachusetts",
+        "zip": "29470"
+    },
+    "contact": {
+        "phone": "655.256.4997x665",
+        "servicePhone": "800525337"
+    },
+    "birthday": "1991-03-02",
+    "ip": "107.22.91.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Successful free through appear machine center stand. Fly story improve year could. Last develop model little society weight interview prepare.",
+        "bio": "Republican unit evening allow action. Few administration discussion safe.\nLess fill catch size market admit think. And big field likely contain term also."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
