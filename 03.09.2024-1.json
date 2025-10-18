@@ -1,0 +1,25 @@
+{
+    "name": "Cathy Vazquez",
+    "age": 1,
+    "address": {
+        "street": "Micheal Ramp",
+        "city": "West Brianfort",
+        "state": "West Virginia",
+        "zip": "51823"
+    },
+    "contact": {
+        "phone": "409-568-0856",
+        "servicePhone": "800289180"
+    },
+    "birthday": "2024-09-01",
+    "ip": "99.134.24.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Indicate far determine bit method nothing its. Medical teach respond opportunity north officer beautiful. Good do since goal picture.",
+        "bio": "Event Mr seat try. Left capital less language discussion.\nAir oil left. Tv low newspaper me.\nFish hit interview threat. Finally improve alone visit contain."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
