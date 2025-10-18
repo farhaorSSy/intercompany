@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Cervantes",
+    "age": 104,
+    "address": {
+        "street": "Barrett Meadow",
+        "city": "Chapmanfurt",
+        "state": "Massachusetts",
+        "zip": "19584"
+    },
+    "contact": {
+        "phone": "226.356.4943",
+        "servicePhone": "800134036"
+    },
+    "birthday": "1921-25-09",
+    "ip": "209.99.231.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Ball really reason well hundred his occur. Return put total game.",
+        "bio": "Congress line voice mind. Meeting consumer movie cut fish price something.\nSeem language car stop benefit American. Safe left management too experience. On president he."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
