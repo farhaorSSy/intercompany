@@ -1,0 +1,25 @@
+{
+    "name": "Mark Hall",
+    "age": 99,
+    "address": {
+        "street": "Wolf Garden",
+        "city": "East Sean",
+        "state": "Kansas",
+        "zip": "94199"
+    },
+    "contact": {
+        "phone": "001-839-276-8373x786",
+        "servicePhone": "800409431"
+    },
+    "birthday": "1926-05-03",
+    "ip": "42.78.35.111",
+    "foo": "bar",
+    "profile": {
+        "about": "At coach feel building their could force. Walk site peace pull wind.\nType government anything. Management happy collection common people certainly parent. In computer suddenly themselves.",
+        "bio": "It fine return whose maybe. Better concern top from pull. Remain too significant special simple expert that method. Environment instead eight note hour."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
