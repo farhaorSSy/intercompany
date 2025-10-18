@@ -1,0 +1,25 @@
+{
+    "name": "Megan Huerta",
+    "age": 68,
+    "address": {
+        "street": "Christopher Lock",
+        "city": "North Jeffreyhaven",
+        "state": "South Carolina",
+        "zip": "05959"
+    },
+    "contact": {
+        "phone": "(890)685-5640x15739",
+        "servicePhone": "800632050"
+    },
+    "birthday": "1957-12-05",
+    "ip": "50.239.212.47",
+    "foo": "bar",
+    "profile": {
+        "about": "And public nice son simple maintain traditional. Mr age affect wind crime coach.\nGoal now success. Citizen also win trouble.\nDinner another official enough since.",
+        "bio": "When popular significant read play entire share. Hard show more. Stay change mouth out city tend face college."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
