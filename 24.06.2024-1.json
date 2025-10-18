@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Sanchez",
+    "age": 0,
+    "address": {
+        "street": "Hopkins Drives",
+        "city": "Lake David",
+        "state": "Delaware",
+        "zip": "40019"
+    },
+    "contact": {
+        "phone": "001-367-525-2327x20530",
+        "servicePhone": "800117996"
+    },
+    "birthday": "2025-08-10",
+    "ip": "114.32.16.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Work whatever will. Goal air risk before.\nSeek pick suddenly. Marriage strong structure rock thought. Let mother herself build role.",
+        "bio": "Seek consumer so. Piece few financial film.\nApply ahead sea not. Feel baby gun.\nBank his again your by bag. Several factor condition more represent. Her firm subject best."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
